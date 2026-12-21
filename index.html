@@ -14,7 +14,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
@@ -24,10 +24,9 @@
     <!-- Navigation -->
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="#">EuroDW '27</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+            <a class="navbar-brand logo" href="#"><span class="lt">&lt;</span><span class="hl">EURO</span><span class="sl">/</span><span class="hl">DW'27</span><span class="lt">&gt;</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">Menu</button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="#overview">Overview</a></li>
@@ -48,9 +47,17 @@
         <div class="container">
             <div class="row justify-content-center text-center">
                 <div class="col-lg-10">
-                    <h1 class="display-3 fw-bold mb-3">EuroSys Doctoral Workshop 2027</h1>
-                    <p class="lead mb-4">(EuroDW '27)</p>
-                    <p class="hero-subtitle">21st Edition | Co-located with EuroSys 2027</p>
+                    <p class="hero-kicker">21st Edition &middot; EuroSys 2027 Workshop</p>
+                    <h1>EuroSys Doctoral Workshop 2027</h1>
+                    <p class="lead">EuroDW '27</p>
+                    <div class="hero-meta">
+                        <span>Rabat, Morocco</span>
+                        <span>Monday, April 19, 2027</span>
+                    </div>
+                    <div class="hero-actions">
+                        <a class="btn-red" href="#submission">Submit your work</a>
+                        <a class="btn-ghost" href="https://2027.eurosys.org/" target="_blank" rel="noopener">EuroSys 2027</a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -89,8 +96,9 @@
                     <div class="card content-card">
                         <div class="card-body">
                             <p class="mb-0">This year, the workshop will take place in an in-person format. We look
-                                forward to seeing you in Rabat, Morocco during <a href="https://2027.eurosys.org/"
-                                    target="_blank" rel="noopener">EuroSys 2027</a>.</p>
+                                forward to seeing you at UM6P Rabat, Morocco, on Monday, April 19, the workshop day of
+                                <a href="https://2027.eurosys.org/" target="_blank" rel="noopener">EuroSys 2027</a>
+                                (April 19&ndash;22, 2027).</p>
                         </div>
                     </div>
                 </div>
@@ -239,10 +247,11 @@
                                 <div class="col-md-4">
                                     <div class="date-item">
                                         <div class="date-label">Workshop Date</div>
-                                        <div class="date-value">TBA (April 2027)</div>
+                                        <div class="date-value">April 19, 2027</div>
                                     </div>
                                 </div>
                             </div>
+                            <p class="date-note mb-0">All deadlines are anywhere on Earth (AoE).</p>
                         </div>
                     </div>
                 </div>
@@ -285,38 +294,19 @@
                     <h2 class="section-title">Past Workshops</h2>
                     <div class="card content-card">
                         <div class="card-body">
-                            <ul>
-                                <li><a href="https://eurodw.github.io/" target="_blank" rel="noopener">EuroDW
-                                        2026 - Edinburgh</a></li>
-                                <li><a href="https://eurodw.github.io/2025/" target="_blank" rel="noopener">EuroDW
-                                        2025 - Rotterdam</a></li>
-                                <li><a href="https://2024.eurosys.org/euroDW.html" target="_blank" rel="noopener">EuroDW
-                                        2024 - Athens</a></li>
-                                <li><a href="https://2023.eurosys.org/euroDW.html" target="_blank" rel="noopener">EuroDW
-                                        2023 - Rome</a></li>
-                                <li><a href="https://sites.google.com/view/eurodw22" target="_blank"
-                                        rel="noopener">EuroDW 2022 -
-                                        Rennes</a></li>
-                                <li><a href="https://eurodw21.github.io/" target="_blank" rel="noopener">EuroDW 2021 -
-                                        Online</a></li>
-                                <li><a href="https://www.eurosys2020.org/workshops/eurodw2020/" target="_blank"
-                                        rel="noopener">EuroDW 2020 -
-                                        Online</a></li>
-                                <li><a href="https://2019.eurosys.org/workshops/eurodw2019/" target="_blank"
-                                        rel="noopener">EuroDW 2019
-                                        - Dresden</a></li>
-                                <li><a href="https://conferences.inf.ed.ac.uk/EuroDW2018/" target="_blank"
-                                        rel="noopener">EuroDW 2018
-                                        - Porto</a></li>
-                                <li><a href="https://eurodw17.kaust.edu.sa/" target="_blank"
-                                        rel="noopener">EuroDW 2017
-                                        - Belgrade</a></li>
-                                <li><a href="https://ipads.se.sjtu.edu.cn/eurodw16/" target="_blank"
-                                        rel="noopener">EuroDW 2016
-                                        - London</a></li>
-                                <li><a href="https://eurodw15.cs.washington.edu/" target="_blank"
-                                        rel="noopener">EuroDW 2015
-                                        - Bordeaux</a></li>
+                            <ul class="past-list">
+                                <li><span class="yr">2026</span><a href="https://eurodw.github.io/" target="_blank" rel="noopener">EuroDW 2026, Edinburgh</a></li>
+                                <li><span class="yr">2025</span><a href="https://eurodw.github.io/2025/" target="_blank" rel="noopener">EuroDW 2025, Rotterdam</a></li>
+                                <li><span class="yr">2024</span><a href="https://2024.eurosys.org/euroDW.html" target="_blank" rel="noopener">EuroDW 2024, Athens</a></li>
+                                <li><span class="yr">2023</span><a href="https://2023.eurosys.org/euroDW.html" target="_blank" rel="noopener">EuroDW 2023, Rome</a></li>
+                                <li><span class="yr">2022</span><a href="https://sites.google.com/view/eurodw22" target="_blank" rel="noopener">EuroDW 2022, Rennes</a></li>
+                                <li><span class="yr">2021</span><a href="https://eurodw21.github.io/" target="_blank" rel="noopener">EuroDW 2021, Online</a></li>
+                                <li><span class="yr">2020</span><a href="https://www.eurosys2020.org/workshops/eurodw2020/" target="_blank" rel="noopener">EuroDW 2020, Online</a></li>
+                                <li><span class="yr">2019</span><a href="https://2019.eurosys.org/workshops/eurodw2019/" target="_blank" rel="noopener">EuroDW 2019, Dresden</a></li>
+                                <li><span class="yr">2018</span><a href="https://conferences.inf.ed.ac.uk/EuroDW2018/" target="_blank" rel="noopener">EuroDW 2018, Porto</a></li>
+                                <li><span class="yr">2017</span><a href="https://eurodw17.kaust.edu.sa/" target="_blank" rel="noopener">EuroDW 2017, Belgrade</a></li>
+                                <li><span class="yr">2016</span><a href="https://ipads.se.sjtu.edu.cn/eurodw16/" target="_blank" rel="noopener">EuroDW 2016, London</a></li>
+                                <li><span class="yr">2015</span><a href="https://eurodw15.cs.washington.edu/" target="_blank" rel="noopener">EuroDW 2015, Bordeaux</a></li>
                             </ul>
                         </div>
                     </div>
@@ -330,9 +320,10 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-center">
-                    <p class="mb-2">&copy; 2027 EuroSys Doctoral Workshop</p>
-                    <p class="mb-0 small text-muted">Part of the <a href="https://2027.eurosys.org/" target="_blank"
-                            rel="noopener">EuroSys 2027</a> Conference</p>
+                    <p class="logo mb-2">&lt;<span style="color:var(--red)">EURO</span>/<span style="color:var(--red)">DW'27</span>&gt;</p>
+                    <p class="mb-1">&copy; 2027 EuroSys Doctoral Workshop</p>
+                    <p class="mb-0">A workshop of <a href="https://2027.eurosys.org/" target="_blank"
+                            rel="noopener">EuroSys 2027</a>, Rabat, Morocco</p>
                 </div>
             </div>
         </div>
